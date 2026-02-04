@@ -7,7 +7,12 @@ import warnings
 
 import librosa
 import numpy as np
-import onnxruntime as ort
+try:
+    import onnxruntime as ort
+    ONNXRUNTIME_AVAILABLE = True
+except ImportError:
+    ONNXRUNTIME_AVAILABLE = False
+    ort = None
 import soundfile as sf
 import torch
 from tqdm import tqdm
