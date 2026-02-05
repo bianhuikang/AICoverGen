@@ -1,5 +1,5 @@
 # MDX Models
-mdxnet_models/*.onnx
+# mdxnet_models/*.onnx
 
 # RVC Models
 rvc_models/*/*.pth
